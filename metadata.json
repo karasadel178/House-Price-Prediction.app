@@ -1,0 +1,8 @@
+{
+  "name": "House Price",
+  "description": "California House Price Prediction (1990 Census ML Project) with on-device regression, classification, K-Means market segments, and model comparison metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

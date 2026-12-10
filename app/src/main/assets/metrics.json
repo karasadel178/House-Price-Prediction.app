@@ -1,0 +1,345 @@
+{
+  "dataset": {
+    "rows": 20640,
+    "features": 8,
+    "capped_rows": 992
+  },
+  "split": {
+    "n_train": 16512,
+    "n_test": 4128
+  },
+  "regression": {
+    "best_model": "HGB (tuned)",
+    "cv": [
+      {
+        "Model": "HGB (tuned)",
+        "CV RMSE": 0.46008173744703795,
+        "CV std": null
+      },
+      {
+        "Model": "Hist Gradient Boosting",
+        "CV RMSE": 0.4605827874554748,
+        "CV std": 0.008661841693135818
+      },
+      {
+        "Model": "Random Forest",
+        "CV RMSE": 0.5038568796934635,
+        "CV std": 0.012795649856208397
+      },
+      {
+        "Model": "KNN (k=8)",
+        "CV RMSE": 0.5907283337281586,
+        "CV std": 0.01986838947484048
+      },
+      {
+        "Model": "Ridge",
+        "CV RMSE": 0.6498815317144725,
+        "CV std": 0.011674162185567629
+      },
+      {
+        "Model": "Linear Regression",
+        "CV RMSE": 0.6498821118744484,
+        "CV std": 0.011669357749374318
+      },
+      {
+        "Model": "Decision Tree",
+        "CV RMSE": 0.6562222600037113,
+        "CV std": 0.018956661617910958
+      },
+      {
+        "Model": "Baseline (mean)",
+        "CV RMSE": 1.1533583797546396,
+        "CV std": 0.016944414429870686
+      }
+    ],
+    "test": [
+      {
+        "Model": "HGB (tuned)",
+        "MAE": 0.2929167749184275,
+        "RMSE": 0.44137063132678794,
+        "R2": 0.8542391376502747,
+        "MAE (USD)": 29291.67749184275
+      },
+      {
+        "Model": "Hist Gradient Boosting",
+        "MAE": 0.29308541314333403,
+        "RMSE": 0.4414904247484446,
+        "R2": 0.85416000432877,
+        "MAE (USD)": 29308.541314333404
+      },
+      {
+        "Model": "Random Forest",
+        "MAE": 0.3198386401405041,
+        "RMSE": 0.4869831677949567,
+        "R2": 0.822555735650553,
+        "MAE (USD)": 31983.86401405041
+      },
+      {
+        "Model": "KNN (k=8)",
+        "MAE": 0.3975707946296788,
+        "RMSE": 0.5814700807442953,
+        "R2": 0.747018471894283,
+        "MAE (USD)": 39757.07946296788
+      },
+      {
+        "Model": "Decision Tree",
+        "MAE": 0.41602397516439504,
+        "RMSE": 0.6321831232964844,
+        "R2": 0.7009664885538525,
+        "MAE (USD)": 41602.3975164395
+      },
+      {
+        "Model": "Ridge",
+        "MAE": 0.4770459331963568,
+        "RMSE": 0.6593533882829757,
+        "R2": 0.6747101219694129,
+        "MAE (USD)": 47704.59331963568
+      },
+      {
+        "Model": "Linear Regression",
+        "MAE": 0.47705239159192164,
+        "RMSE": 0.6593624794786725,
+        "R2": 0.6747011516831312,
+        "MAE (USD)": 47705.23915919216
+      },
+      {
+        "Model": "Baseline (mean)",
+        "MAE": 0.9118114544108865,
+        "RMSE": 1.1560703870423301,
+        "R2": -6.029752382286091e-06,
+        "MAE (USD)": 91181.14544108865
+      }
+    ],
+    "tuning": {
+      "best_params": {
+        "model__min_samples_leaf": 20.0,
+        "model__max_iter": 600.0,
+        "model__max_depth": null,
+        "model__learning_rate": 0.03,
+        "model__l2_regularization": 0.0
+      },
+      "tuned_cv_rmse": 0.46008173744703795,
+      "untuned_cv_rmse": 0.4605827874554748,
+      "used_tuned": true
+    },
+    "best_metrics": {
+      "MAE": 0.2929167749184275,
+      "RMSE": 0.44137063132678794,
+      "R2": 0.8542391376502747,
+      "MAE_usd": 29291.67749184275,
+      "train_R2": 0.9109752437633263
+    },
+    "capped_effect": {
+      "all_rows": {
+        "RMSE": 0.44137063132678794,
+        "R2": 0.8542391376502747
+      },
+      "without_capped": {
+        "RMSE": 0.4199351000810034,
+        "R2": 0.8130457548659887
+      }
+    },
+    "error_by_band": [
+      {
+        "band": "200-300k",
+        "count": 972,
+        "mean_abs_err_usd": 31836.0
+      },
+      {
+        "band": "400k+",
+        "count": 351,
+        "mean_abs_err_usd": 57730.0
+      },
+      {
+        "band": "100-200k",
+        "count": 1641,
+        "mean_abs_err_usd": 22706.0
+      },
+      {
+        "band": "<$100k",
+        "count": 741,
+        "mean_abs_err_usd": 18257.0
+      },
+      {
+        "band": "300-400k",
+        "count": 423,
+        "mean_abs_err_usd": 44726.0
+      }
+    ],
+    "permutation_importance": {
+      "Latitude": 0.6892425055154523,
+      "Longitude": 0.6147903450941505,
+      "MedInc": 0.37395997106512946,
+      "AveOccup": 0.11689488842482074,
+      "MinCityDist_km": 0.06569373364997785,
+      "HouseAge": 0.056886394387066976,
+      "RoomsPerPerson": 0.02845411303031269,
+      "BedroomRatio": 0.024021074143422083,
+      "AveRooms": 0.011683355139245632,
+      "AveBedrms": 0.007079065007273977,
+      "Households": 0.004478596881828012,
+      "Population": 0.002813370377898827
+    }
+  },
+  "classification": {
+    "threshold": 1.7965,
+    "best_model": "Hist Gradient Boosting",
+    "cv": [
+      {
+        "Model": "Hist Gradient Boosting",
+        "CV F1": 0.9059910575048414
+      },
+      {
+        "Model": "Random Forest",
+        "CV F1": 0.8898893771988694
+      },
+      {
+        "Model": "KNN (k=15)",
+        "CV F1": 0.858275134170787
+      },
+      {
+        "Model": "Logistic Regression",
+        "CV F1": 0.8526293643593407
+      },
+      {
+        "Model": "Decision Tree",
+        "CV F1": 0.8366455935058786
+      }
+    ],
+    "results": [
+      {
+        "Model": "Hist Gradient Boosting",
+        "Accuracy": 0.9098837209302325,
+        "Precision": 0.9077366650648726,
+        "Recall": 0.9130014499758338,
+        "F1": 0.9103614457831325,
+        "ROC-AUC": 0.9682901998581714
+      },
+      {
+        "Model": "Random Forest",
+        "Accuracy": 0.8900193798449613,
+        "Precision": 0.8918000970402717,
+        "Recall": 0.88835186080232,
+        "F1": 0.8900726392251816,
+        "ROC-AUC": 0.9613069829117873
+      },
+      {
+        "Model": "KNN (k=15)",
+        "Accuracy": 0.8517441860465116,
+        "Precision": 0.8477326968973747,
+        "Recall": 0.8583856935717739,
+        "F1": 0.8530259365994236,
+        "ROC-AUC": 0.9310705150219328
+      },
+      {
+        "Model": "Logistic Regression",
+        "Accuracy": 0.844234496124031,
+        "Precision": 0.837594696969697,
+        "Recall": 0.8550024166263895,
+        "F1": 0.8462090408993064,
+        "ROC-AUC": 0.9283605836616337
+      },
+      {
+        "Model": "Decision Tree",
+        "Accuracy": 0.8415697674418605,
+        "Precision": 0.8323156411460779,
+        "Recall": 0.8564523924601256,
+        "F1": 0.8442115292996665,
+        "ROC-AUC": 0.9016681881593053
+      }
+    ],
+    "confusion": [
+      [
+        1867,
+        192
+      ],
+      [
+        180,
+        1889
+      ]
+    ]
+  },
+  "clustering": {
+    "k": 5,
+    "silhouette": 0.20302088715203429,
+    "by_k": [
+      {
+        "k": 2,
+        "Inertia": 165502.89014101456,
+        "Silhouette": 0.16659234637931347
+      },
+      {
+        "k": 3,
+        "Inertia": 144840.63917388918,
+        "Silhouette": 0.18640966770326856
+      },
+      {
+        "k": 4,
+        "Inertia": 129320.35848564876,
+        "Silhouette": 0.19681151924557094
+      },
+      {
+        "k": 5,
+        "Inertia": 114201.43801089813,
+        "Silhouette": 0.20302088715203429
+      },
+      {
+        "k": 6,
+        "Inertia": 104892.68071001767,
+        "Silhouette": 0.18480844027315552
+      },
+      {
+        "k": 7,
+        "Inertia": 97525.52426562396,
+        "Silhouette": 0.19437268543846836
+      },
+      {
+        "k": 8,
+        "Inertia": 92110.88382488544,
+        "Silhouette": 0.17449830266720678
+      }
+    ],
+    "profiles": [
+      {
+        "Cluster": 3,
+        "n_blocks": 4494,
+        "mean_price": 2.713,
+        "mean_income": 5.295,
+        "mean_age": 27.684,
+        "mean_rooms": 6.061
+      },
+      {
+        "Cluster": 0,
+        "n_blocks": 1480,
+        "mean_price": 2.084,
+        "mean_income": 4.034,
+        "mean_age": 16.696,
+        "mean_rooms": 5.297
+      },
+      {
+        "Cluster": 2,
+        "n_blocks": 5725,
+        "mean_price": 1.963,
+        "mean_income": 3.726,
+        "mean_age": 30.22,
+        "mean_rooms": 5.437
+      },
+      {
+        "Cluster": 4,
+        "n_blocks": 395,
+        "mean_price": 1.619,
+        "mean_income": 3.344,
+        "mean_age": 19.709,
+        "mean_rooms": 8.857
+      },
+      {
+        "Cluster": 1,
+        "n_blocks": 4418,
+        "mean_price": 1.582,
+        "mean_income": 2.582,
+        "mean_age": 32.454,
+        "mean_rooms": 4.16
+      }
+    ]
+  }
+}

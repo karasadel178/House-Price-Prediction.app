@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">House Price</string>
+    <string name="app_subtitle">California Housing (1990 census) • ML course, Project 3</string>
+
+    <!-- Navigation -->
+    <string name="nav_predict">Predict</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_segments">Segments</string>
+    <string name="nav_limitations">Limitations</string>
+
+    <!-- Predict Screen -->
+    <string name="predict_title">Predict a block\'s house value</string>
+    <string name="predict_description">Enter the characteristics of a census block. The app returns the predicted price, whether the block is expensive, and its market segment.</string>
+    <string name="predict_button">Predict</string>
+    <string name="predict_calculating">Running models…</string>
+    <string name="label_med_inc">Median income (× $10,000)</string>
+    <string name="label_house_age">Median house age (years)</string>
+    <string name="label_ave_rooms">Average rooms per household</string>
+    <string name="label_ave_bedrms">Average bedrooms per household</string>
+    <string name="label_population">Block population</string>
+    <string name="label_ave_occup">Average household size</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+
+    <string name="metric_predicted_value">Predicted value</string>
+    <string name="metric_class">Class</string>
+    <string name="metric_market_segment">Market segment</string>
+    <string name="class_expensive">Expensive</string>
+    <string name="class_not_expensive">Not expensive</string>
+    <string name="warning_price_cap">The dataset caps prices at $500,000, so the model cannot predict above that and is less accurate for expensive blocks.</string>
+    <string name="map_section_title">Block location in California</string>
+
+    <!-- Model Comparison Screen -->
+    <string name="models_title">Model comparison</string>
+    <string name="models_subtitle">All numbers below were saved by the notebook after real training.</string>
+    <string name="section_regression">Regression</string>
+    <string name="section_classification">Classification (expensive / not expensive)</string>
+    <string name="section_figures">Figures from the notebook</string>
+    <string name="tab_cv">Cross-validation (train)</string>
+    <string name="tab_test">Final test scores</string>
+    <string name="best_hyperparameters">Best hyperparameters</string>
+    <string name="error_by_band_title">Error by price band (USD)</string>
+    <string name="confusion_matrix_title">Confusion matrix (test set)</string>
+    <string name="fig_predicted_vs_actual">Predicted vs actual</string>
+    <string name="fig_feature_importance">Feature importance</string>
+    <string name="fig_classification">Confusion matrix and ROC</string>
+
+    <!-- Market Segments Screen -->
+    <string name="segments_title">Market segments (K-Means)</string>
+    <string name="chart_silhouette_title">Silhouette by k (higher is better)</string>
+    <string name="chart_inertia_title">Inertia by k (elbow)</string>
+    <string name="warning_silhouette_overlap">A silhouette of about 0.2 means the clusters overlap. The segments are a useful summary of the market, not sharply separated groups.</string>
+    <string name="fig_clusters_pca">Clusters (PCA)</string>
+    <string name="fig_clusters_map">Segments on the map</string>
+
+    <!-- Limitations Screen -->
+    <string name="limitations_title">Limitations</string>
+    <string name="limitations_subtitle">Important methodological boundaries for interpreting model outputs.</string>
+</resources>
